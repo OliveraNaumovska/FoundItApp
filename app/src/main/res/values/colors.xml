@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bgPink">#FFEBE8</color>
+    <color name="bgPinkTint">#FFCFC7</color>
+    <color name="redText">#D11F00</color>
+    <color name="darkRedText">#470B00</color>
+    <color name="hintRed">#9C2007</color>
+</resources>

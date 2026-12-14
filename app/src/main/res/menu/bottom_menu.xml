@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/twotone_home_24"
+        android:title="@string/home" />
+
+    <item
+        android:icon="@drawable/twotone_face_24"
+        android:title="@string/profile" />
+
+    <item
+        android:icon="@drawable/twotone_map_24"
+        android:title="@string/map" />
+</menu>

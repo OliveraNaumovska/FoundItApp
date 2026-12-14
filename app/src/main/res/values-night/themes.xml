@@ -1,0 +1,57 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Base.Theme.FoundItApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/redText</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/bgPinkTint</item>
+        <item name="colorOnPrimaryContainer">@color/redText</item>
+
+        <item name="colorSecondary">@color/darkRedText</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/bgPink</item>
+        <item name="colorOnSecondaryContainer">@color/darkRedText</item>
+
+        <item name="colorSurface">@color/bgPinkTint</item>
+        <item name="colorOnSurface">@color/darkRedText</item>
+        <item name="colorSurfaceVariant">@color/bgPink</item>
+        <item name="colorOnSurfaceVariant">@color/darkRedText</item>
+        <item name="android:colorBackground">@color/bgPink</item>
+
+        <item name="android:textColorPrimary">@color/darkRedText</item>
+        <item name="android:textColorSecondary">@color/darkRedText</item>
+        <item name="android:textColorTertiary">@color/darkRedText</item>
+        <item name="android:editTextColor">@color/darkRedText</item>
+        <item name="android:textColorHint">@color/hintRed</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="popupMenuStyle">@style/Widget.FoundItApp.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.FoundItApp.PopupMenu</item>
+        <item name="android:textColorAlertDialogListItem">@color/darkRedText</item>
+    </style>
+
+    <style name="Theme.FoundItApp" parent="Base.Theme.FoundItApp" />
+
+    <style name="ToolbarTitleFont" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold|italic</item>
+        <item name="android:textColor">@color/redText</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="Widget.FoundItApp.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@color/bgPinkTint</item>
+        <item name="android:textColor">@color/darkRedText</item>
+    </style>
+
+    <style name="ThemeOverlay.FoundItApp.PopupMenu" parent="ThemeOverlay.Material3.Light">
+        <item name="colorSurface">@color/bgPinkTint</item>
+        <item name="android:colorBackground">@color/bgPinkTint</item>
+        <item name="android:textColorPrimary">@color/darkRedText</item>
+        <item name="popupMenuStyle">@style/Widget.FoundItApp.PopupMenu</item>
+    </style>
+
+    <style name="ThemeOverlay.FoundItApp.ToolbarIcons" parent="">
+        <item name="colorControlNormal">@color/darkRedText</item>
+    </style>
+</resources>

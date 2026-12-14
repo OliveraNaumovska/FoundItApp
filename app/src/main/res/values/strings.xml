@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">FoundItApp</string>
+
+    <string name="foundit">Found It</string>
+    <string name="login">Најави се</string>
+    <string name="logout">Одјави се</string>
+    <string name="createacc">Креирај сметка</string>
+    <string name="email">Е-пошта</string>
+    <string name="password">Лозинка</string>
+    <string name="confpassword">Потврди лозинка</string>
+    <string name="goback">Назад</string>
+    <string name="fullname">Име и презиме</string>
+
+    <string name="latest">Најнови објави</string>
+    <string name="lost">Изгубени</string>
+    <string name="lostItems">Изгубени предмети</string>
+    <string name="found">Најдени</string>
+    <string name="foundItems">Пронајдени предмети</string>
+
+    <string name="profileAcc">Кориснички профил</string>
+    <string name="username">Корисничко име:</string>
+    <string name="mypost">Мои објави</string>
+    <string name="savedItems">Зачувани предмети</string>
+
+    <string name="home">Дома</string>
+    <string name="profile">Профил</string>
+    <string name="map">Мапа</string>
+    <string name="newpost">Нова објава</string>
+
+    <string name="contact">Контакт</string>
+    <string name="description">Податоци</string>
+    <string name="date">Датум</string>
+    <string name="location">Локација</string>
+    <string name="details">Детали</string>
+    <string name="item">Предмет</string>
+    <string name="category">Категорија</string>
+    <string name="type">Тип</string>
+
+    <string name="lostТype">Изгубено</string>
+    <string name="foundType">Најдено</string>
+    <string name="cancel">Откажи</string>
+    <string name="save">Зачувај</string>
+
+    <string name="search">Пребарај</string>
+    <string name="call">Јави се</string>
+    <string name="markresolved">Означи решено</string>
+    <string name="change">Измени</string>
+    <string name="delete">Избриши</string>
+
+    <string name="resolvedhistory">Историја на пронајдени</string>
+    <string name="close">Затвори</string>
+    <string name="searchlocation">Пребарај локација (на пр. ФЕИТ, Центар)...</string>
+    <string name="taporsearch">Допри на мапата или пребарај локација</string>
+    <string name="confirmloc">Потврди локација</string>
+    <string name="myloc">Моја локација</string>
+    <string name="frommap">Од мапа</string>
+    <string name="tel">Телефон</string>
+    <string name="gallery">Галерија</string>
+    <string name="camera">Камера</string>
+    <string name="edit">Исечи или ротирај слика</string>
+
+    <string name="allitems">Сите предмети</string>
+    <string name="all">Сите</string>
+    <string name="desc">DESC</string>
+    <string name="asc">ASC</string>
+
+    <string name="editpfp">Промени слика</string>
+    <string name="rotate">Ротирај 90°</string>
+    <string name="resolved">Решени</string>
+    <string name="deleteprofile">Избриши профил</string>
+    <string name="changeName">Промени име</string>
+    <string name="changePass">Промени лозинка</string>
+
+</resources>

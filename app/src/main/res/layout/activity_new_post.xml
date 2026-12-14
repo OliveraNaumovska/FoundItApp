@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bgPink"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/NewPost"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/newpost"
+            android:textColor="@color/redText"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/radioCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardBackgroundColor="@color/bgPinkTint"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="2dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/NewPost"
+            app:strokeColor="@color/redText"
+            app:strokeWidth="1dp">
+
+            <RadioGroup
+                android:id="@+id/PostType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checkedButton="@id/TypeLost"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp">
+
+                <RadioButton
+                    android:id="@+id/TypeLost"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:buttonTint="@color/radio_btn_tint"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:paddingStart="6dp"
+                    android:text="@string/lostТype"
+                    android:textColor="@color/radio_btn_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:buttonTint="@color/radio_btn_tint"
+                    app:useMaterialThemeColors="false" />
+
+                <RadioButton
+                    android:id="@+id/TypeFound"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:buttonTint="@color/radio_btn_tint"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:paddingStart="6dp"
+                    android:text="@string/foundType"
+                    android:textColor="@color/radio_btn_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:buttonTint="@color/radio_btn_tint"
+                    app:useMaterialThemeColors="false" />
+            </RadioGroup>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/fieldsCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardBackgroundColor="@color/bgPinkTint"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/radioCard"
+            app:strokeColor="@color/hintRed"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <EditText
+                    android:id="@+id/PostTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints=""
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:hint="@string/item"
+                    android:textColor="@color/darkRedText"
+                    android:textColorHint="@color/hintRed" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="@string/category"
+                    android:textColor="@color/darkRedText"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/PostCategorySpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:layout_marginTop="4dp"
+                    android:background="@color/bgPink" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="@string/location"
+                    android:textColor="@color/darkRedText"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/PostLocationSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:layout_marginTop="4dp"
+                    android:background="@color/bgPink" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/UseCurrentLocationBtn"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.15"
+                        android:ellipsize="none"
+                        android:fontFamily="sans-serif-condensed-medium"
+                        android:maxLines="2"
+                        android:paddingHorizontal="6dp"
+                        android:text="@string/myloc"
+                        android:textColor="@color/redText"
+                        android:textSize="13sp"
+                        app:backgroundTint="@color/bgPink"
+                        app:cornerRadius="12dp"
+                        app:strokeColor="@color/redText"
+                        app:strokeWidth="1dp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/PickFromMapBtn"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1"
+                        android:ellipsize="none"
+                        android:fontFamily="sans-serif-condensed-medium"
+                        android:maxLines="2"
+                        android:paddingHorizontal="6dp"
+                        android:text="@string/frommap"
+                        android:textColor="@color/redText"
+                        android:textSize="13sp"
+                        app:backgroundTint="@color/bgPink"
+                        app:cornerRadius="12dp"
+                        app:strokeColor="@color/redText"
+                        app:strokeWidth="1dp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/SelectedLocationSummary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed"
+                    android:text=""
+                    android:textColor="@color/darkRedText"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="@string/date"
+                    android:textColor="@color/darkRedText"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/PostDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:autofillHints="" android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:hint="@string/date"
+                    android:textColor="@color/darkRedText"
+                    android:textColorHint="@color/hintRed" />
+
+                <EditText
+                    android:id="@+id/PostDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:autofillHints="" android:fontFamily="sans-serif-condensed-medium"
+                    android:hint="@string/description"
+                    android:textColor="@color/darkRedText"
+                    android:textColorHint="@color/hintRed" />
+
+                <EditText
+                    android:id="@+id/PostPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:autofillHints="" android:fontFamily="sans-serif-condensed-medium"
+                    android:hint="@string/tel"
+                    android:inputType="phone"
+                    android:textColor="@color/darkRedText"
+                    android:textColorHint="@color/hintRed" />
+
+                <EditText
+                    android:id="@+id/PostEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:autofillHints="" android:fontFamily="sans-serif-condensed-medium"
+                    android:hint="@string/email"
+                    android:inputType="textEmailAddress"
+                    android:textColor="@color/darkRedText"
+                    android:textColorHint="@color/hintRed" />
+
+                <ImageView
+                    android:id="@+id/PostImagePreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:layout_marginTop="14dp"
+                    android:background="@color/bgPink"
+                    android:contentDescription="@string/item"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/PickImageBtn"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-condensed-medium"
+                        android:text="@string/gallery"
+                        android:textColor="@color/redText"
+                        android:textSize="14sp"
+                        app:backgroundTint="@color/bgPink"
+                        app:cornerRadius="12dp"
+                        app:strokeColor="@color/redText"
+                        app:strokeWidth="1dp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/TakePhotoBtn"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-condensed-medium"
+                        android:text="@string/camera"
+                        android:textColor="@color/redText"
+                        android:textSize="14sp"
+                        app:backgroundTint="@color/bgPink"
+                        app:cornerRadius="12dp"
+                        app:strokeColor="@color/redText"
+                        app:strokeWidth="1dp" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/CropImageBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="42dp"
+                    android:layout_marginTop="6dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="@string/edit"
+                    android:textColor="@color/darkRedText"
+                    android:textSize="14sp"
+                    android:visibility="gone"
+                    app:backgroundTint="@color/bgPink"
+                    app:cornerRadius="12dp"
+                    app:strokeColor="@color/hintRed"
+                    app:strokeWidth="1dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/SavePost"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="18dp"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:text="@string/save"
+            android:textSize="17sp"
+            app:backgroundTint="@color/redText"
+            app:cornerRadius="14dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/fieldsCard" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/CancelPost"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:text="@string/cancel"
+            android:textSize="17sp"
+            app:backgroundTint="@color/hintRed"
+            app:cornerRadius="14dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/SavePost" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
